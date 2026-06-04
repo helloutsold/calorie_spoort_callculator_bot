@@ -1,13 +1,3 @@
-"""Telegram-бот: калькулятор расхода калорий при занятиях спортом.
-
-Запуск:
-    1. Создайте бота через @BotFather и получите токен.
-    2. Установите зависимости: pip install -r requirements.txt
-    3. Передайте токен через переменную окружения BOT_TOKEN
-       или создайте файл .env с содержимым BOT_TOKEN=ваш_токен
-    4. Запустите: python bot.py
-"""
-
 from __future__ import annotations
 
 import os
